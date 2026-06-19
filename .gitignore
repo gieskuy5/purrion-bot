@@ -1,0 +1,6 @@
+auth.txt
+sessions/
+__pycache__/
+*.pyc
+*.log
+.env

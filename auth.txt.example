@@ -1,0 +1,14 @@
+# auth.txt — Twitter credentials for Purrion bot
+# Format: auth_token:ct0
+# One account per line
+# Lines starting with # are ignored
+#
+# Example:
+# abc123def456:7de3d2dedc15d09d68f0b2998f19027a
+# xyz789ghi012:8ef4e3efe26e10e79g1c3099g20038b
+#
+# How to get your Twitter cookies:
+# 1. Login to x.com in browser
+# 2. Open DevTools (F12) > Application > Cookies > x.com
+# 3. Copy "auth_token" and "ct0" values
+# 4. Paste in format: auth_token:ct0
